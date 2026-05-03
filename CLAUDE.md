@@ -14,13 +14,22 @@ There are no tests, no linter, and no package manager. The entire game is a sing
 
 ## Git workflow
 
-Every change must be committed and pushed to GitHub:
+**Commit and push after every meaningful change.** Never leave completed work uncommitted. This ensures we can always revert to a known-good state and never lose progress.
+
+After each feature, fix, or tuning pass:
 
 ```
-git add shooter.html
-git commit -m "<concise message describing what changed and why>"
+git add shooter.html        # or whichever files changed
+git commit -m "<type>: <concise description of what changed and why>"
 git push
 ```
+
+Commit message types: `feat` (new feature), `fix` (bug fix), `balance` (gameplay tuning), `refactor` (code restructure with no behaviour change), `docs` (CLAUDE.md or comments).
+
+Good examples:
+- `feat: add shield power-up that absorbs one hit`
+- `fix: prevent tank charge from pushing player off-screen`
+- `balance: reduce fast enemy speed in levels 1-2 to ease early difficulty`
 
 The remote is `origin` → `https://github.com/mundrathichaitanya-source/pixel-assault`.
 
